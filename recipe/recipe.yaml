@@ -1,5 +1,5 @@
 context:
-  version: "7.3.3"
+  version: "7.3.4"
 
 package:
   name: webpack-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/webpack-cli/-/webpack-cli-${{ version }}.tgz
-  sha256: 2816776f9c9103da44b40a6d2d37f133242e6194e37ec5dc929b22aa1450375a
+  sha256: 9ce2c14ba0a7f9eae2af0f8c71d5ba1a4731134c7fd6a4647915a4775cb0bbe6
 
 build:
   number: 0
